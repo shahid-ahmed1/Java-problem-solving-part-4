@@ -1,0 +1,145 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".MainActivity"
+    android:orientation="vertical"
+    android:layout_margin="20dp">
+
+    <TextView
+
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Enter Your Subjects Mark"
+        android:textStyle="bold"
+        android:textSize="20sp"
+        android:gravity="center"
+        />
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:weightSum="2"
+
+        >
+        <EditText
+            android:layout_weight="1"
+            android:id="@+id/physics"
+            android:layout_marginVertical="20dp"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Physics Mark"
+            android:background="@drawable/border_corner"
+            android:padding="10dp"
+            android:gravity="center"
+            android:inputType="number"
+
+            >
+
+        </EditText>
+        <EditText
+            android:layout_marginLeft="10dp"
+            android:layout_weight="1"
+            android:id="@+id/chemisty"
+            android:layout_marginVertical="20dp"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Chemisty Mark"
+            android:background="@drawable/border_corner"
+            android:padding="10dp"
+            android:gravity="center"
+            android:inputType="number"
+            >
+
+        </EditText>
+
+    </LinearLayout>
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:weightSum="2"
+
+        >
+        <EditText
+            android:layout_weight="1"
+            android:id="@+id/biology"
+            android:layout_marginVertical="20dp"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Biology Mark"
+            android:background="@drawable/border_corner"
+            android:padding="10dp"
+            android:gravity="center"
+            android:inputType="number"
+
+            >
+
+        </EditText>
+        <EditText
+            android:layout_marginLeft="10dp"
+            android:layout_weight="1"
+            android:id="@+id/math"
+            android:layout_marginVertical="20dp"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Math Mark"
+            android:background="@drawable/border_corner"
+            android:padding="10dp"
+            android:gravity="center"
+            android:inputType="number"
+            >
+
+        </EditText>
+
+    </LinearLayout>
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:weightSum="2"
+
+        >
+        <EditText
+            android:layout_weight="1"
+            android:id="@+id/computer"
+            android:layout_marginVertical="20dp"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="computer Mark"
+            android:background="@drawable/border_corner"
+            android:padding="10dp"
+            android:gravity="center"
+            android:inputType="number"
+
+            >
+
+        </EditText>
+
+
+    </LinearLayout>
+
+
+
+
+    <Button
+        android:id="@+id/button"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Submet"
+        android:textSize="20sp"
+        android:textStyle="bold"
+        />
+    <TextView
+        android:id="@+id/textView"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="20sp"
+        android:textStyle="bold"
+        android:textSize="20sp"
+        android:gravity="center"
+        />
+</LinearLayout>
